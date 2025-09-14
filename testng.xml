@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/ShivaKumarBantu/IdeaProjects/JenkinsTask">
+        <classes>
+            <class name="SeleniumWebdriver.Task2_1">
+                <methods>
+                    <include name="task2"/>
+                    <include name="task2step2"/>
+                    <include name="task2step3"/>
+                </methods>
+            </class>
+            <class name="SeleniumWebdriver.Task3_2">
+                <methods>
+                    <include name="chrome"/>
+                </methods>
+            </class>
+            <class name="SeleniumWebdriver.Task3_2_1">
+                <methods>
+                    <include name="Edge"/>
+                </methods>
+            </class>
+            <class name="SeleniumWebdriver.Task3_2_2">
+                <methods>
+                    <include name="FireFox"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
